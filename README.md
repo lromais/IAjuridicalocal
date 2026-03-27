@@ -1,5 +1,5 @@
 """
-# ⚖️ LexAI - Assistente Jurídico com RAG (Local + Scraper)
+# ⚖️ JurAI - Assistente Jurídico com RAG (Local + Scraper)
 
 ## 🚀 Features
 - RAG com leis reais

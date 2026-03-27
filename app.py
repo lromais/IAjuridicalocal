@@ -3,7 +3,7 @@ from query import get_engine, query_with_log
 
 st.set_page_config(page_title="LexAI", layout="wide")
 
-st.title("⚖️ LexAI - Assistente Jurídico")
+st.title("⚖️ JurAI - Assistente Jurídico")
 
 if "engine" not in st.session_state:
     st.session_state.engine = get_engine()
